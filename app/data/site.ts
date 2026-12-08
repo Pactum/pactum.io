@@ -12,6 +12,8 @@ export const site = {
   contentUpdated: "2026-11-25",
   linkedin: "https://www.linkedin.com/in/swezey-matt/",
   github: "https://github.com/pactum",
+  x: "https://x.com/pactumio",
+  xHandle: "@pactumio",
   // TODO(content): set bookingUrl to turn on the "Book an intro call" buttons on the
   // CTA band and Contact page. Leave empty to hide them. Example: "https://cal.com/your-handle/intro"
   // If the booking page is embedded rather than linked, update the CSP in app/entry.server.tsx.
