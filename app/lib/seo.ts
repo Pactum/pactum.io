@@ -49,6 +49,7 @@ export function pageMeta({
     { property: "og:image:alt", content: imageAlt },
     { property: "og:locale", content: site.locale },
     { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:site", content: site.xHandle },
     { name: "twitter:title", content: fullTitle },
     { name: "twitter:description", content: description },
     { name: "twitter:image", content: imageUrl },
@@ -113,7 +114,7 @@ export function organizationJsonLd() {
         },
       })),
     },
-    sameAs: [site.linkedin, site.github],
+    sameAs: [site.linkedin, site.github, site.x],
   };
 }
 

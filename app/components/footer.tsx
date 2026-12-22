@@ -71,6 +71,9 @@ export function Footer() {
           <Link href={site.github} target="_blank" rel="noopener noreferrer" color="ink.200" _hover={{ color: "white" }} fontSize="sm">
             GitHub
           </Link>
+          <Link href={site.x} target="_blank" rel="noopener noreferrer" color="ink.200" _hover={{ color: "white" }} fontSize="sm">
+            X
+          </Link>
           <Link asChild color="ink.200" _hover={{ color: "white" }} fontSize="sm">
             <RouterLink to="/terms">Terms of Service</RouterLink>
           </Link>

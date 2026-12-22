@@ -29,6 +29,7 @@ ${hero.body}
 - Main cloud: AWS
 - Engagements: assessments, scoped project builds, workshops and coaching, and contract principal engineering
 ${site.email ? `- Email: ${site.email}\n` : ""}- LinkedIn: ${site.linkedin}
+- X: ${site.x}
 
 ## Results
 
