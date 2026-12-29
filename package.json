@@ -20,8 +20,8 @@
     "@react-router/serve": "^8",
     "compression": "^1.8.2",
     "express": "^5.3.0",
-    "isbot": "^5.2.6",
-    "lucide-react": "^1.94.0",
+    "isbot": "^5.2.8",
+    "lucide-react": "^1.96.0",
     "morgan": "^1.12.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -33,7 +33,7 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "typescript": "^7.1.2",
-    "vite": "^8.4.4",
+    "vite": "^8.4.6",
     "vite-plugin-react-router-amplify-hosting": "^1.1.1"
   }
 }
